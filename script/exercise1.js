@@ -4,8 +4,9 @@
 //Use a while loop to keep asking the user for input until they guess correctly.
 //Provide feedback if the guess is too high or too low.
 
+/*
 function guessNumberGame(){
-    const number = Math.floor(Math.random()*10);
+    const number = Math.floor(Math.random()*10 +1);
     let guess= null; 
 
     while( guess!==number){
@@ -18,8 +19,7 @@ function guessNumberGame(){
         }else {
             console.log("Congrats!You won!");
         }
-
     };
 }
 
-guessNumberGame();
+guessNumberGame();*/
