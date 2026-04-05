@@ -3,10 +3,11 @@
 //Inside the function, use a for loop to generate an array of random numbers between 1 and 100.
 //Return the array from the function.
 
+/*
 function generateRandomArray(lenght){ //lenght = total of items inside the array
     const array = [];
 
-    for(let i = 0; i <= lenght; i++){
+    for(let i = 0; i < lenght; i++){
         const randomNumber = Math.floor(Math.random()*100 + 1);
         array.push(randomNumber);
     }
@@ -16,3 +17,5 @@ function generateRandomArray(lenght){ //lenght = total of items inside the array
 console.log(generateRandomArray(8));
 console.log(generateRandomArray(5));
 console.log(generateRandomArray(6));
+
+*/
