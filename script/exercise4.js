@@ -31,6 +31,9 @@ this function should display the total amount of the account to the user 
 HINT: it's more a thinking poblem than a technical problem :)  */
 
 
+//Version 1
+
+
 const bankAccount = {
     accountName :"John Smith",
     balance : 10000 , 

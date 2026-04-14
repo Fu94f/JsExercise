@@ -1,3 +1,6 @@
+
+//Bank account - Version 2
+
 const bankAccount = {
     accountName :"John Smith",
     balance : 10000 , 
@@ -77,9 +80,11 @@ function atm(){
     while(running){
         const message = parseFloat(
             prompt(
-                "Select a choice 1) See balance 2)Make a deposit 3)Make a withdrawal 4)Get an account name 5)Exit"
+                "Select a choice 1)See balance 2)Make a deposit 3)Make a withdrawal 4)Get an account name 5)Exit"
             )
         );
+
+
 
        switch (message){
 
