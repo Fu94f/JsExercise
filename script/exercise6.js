@@ -101,8 +101,6 @@ function addBook() {
 
 
 function listBooks(){
-  console.log("FUNCTION CALLED");
-
   console.log("Your Library:");
 
     library.forEach(book => {
@@ -132,18 +130,7 @@ function markAsRead(title){
 
 };
 
-function listBooks(){
-  console.log("FUNCTION CALLED");
-
-  console.log("Your Library:");
-
-    library.forEach(book => {
-        console.log(`Title: ${book.title}`);
-        console.log(`Author: ${book.author}`);
-        console.log(`Read: ${book.isRead ? "Read" : "Not Read"}`);
-    });
-
-};    
+ 
 
 // Menu
 
