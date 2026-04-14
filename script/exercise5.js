@@ -73,7 +73,7 @@ const bankAccount = {
 };
 
 
-let running= true;
+let running = true;
 
 function atm(){
 

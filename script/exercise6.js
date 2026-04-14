@@ -101,6 +101,8 @@ function addBook() {
 
 
 function listBooks(){
+  console.log("FUNCTION CALLED");
+
   console.log("Your Library:");
 
     library.forEach(book => {
@@ -112,6 +114,8 @@ function listBooks(){
 };    
 
 function markAsRead(title){
+
+     title = title.trim().toLowerCase();
 
     const book = library.find(book => book.title.toLowerCase() === title);
 
@@ -128,7 +132,18 @@ function markAsRead(title){
 
 };
 
+function listBooks(){
+  console.log("FUNCTION CALLED");
 
+  console.log("Your Library:");
+
+    library.forEach(book => {
+        console.log(`Title: ${book.title}`);
+        console.log(`Author: ${book.author}`);
+        console.log(`Read: ${book.isRead ? "Read" : "Not Read"}`);
+    });
+
+};    
 
 // Menu
 
@@ -148,7 +163,7 @@ while(running){
         break;
         case "2": listBooks();
         break;
-        case "3": const title = prompt("Enter the title of the book to mark as read:").trim().toLowerCase();
+        case "3": const title = prompt("Enter the title of the book to mark as read:");
         markAsRead(title);
         break;
         case "4": 
@@ -158,6 +173,9 @@ while(running){
     default:
         alert("invalid choice");
         
-    }
+    };
 
 };
+
+
+
